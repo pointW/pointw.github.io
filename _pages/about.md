@@ -19,6 +19,8 @@ My research interests include embodied AI, robot learning, robotic manipulation,
 
 Email: dianwang at um dot edu dot mo / [CV](dian_wang_CV.pdf)
 
+**I am recruiting Ph.D. students for Fall 2027** through [UM’s Ph.D. in Computer Science](https://fic.um.edu.mo/programmes/phd_computer_science/) and the [UM-HK PolyU dual Ph.D. program in Robotics and Embodied Intelligence](https://www.um.edu.mo/news-and-press-releases/press-release/detail/63270/). If you are interested in working with me, please email me with the subject line **Prospective PhD - Your Name** and attach your CV and any other relevant materials.
+
 ## News
 <style>
 #myList {
