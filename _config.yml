@@ -128,6 +128,7 @@ include:
   - files
 exclude:
   - dian_CV
+  - dian_wang_CV.pdf
   - _pages/cv-json.md
   - _pages/publications.html
   - _portfolio
